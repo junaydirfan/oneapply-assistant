@@ -4,6 +4,8 @@ Early access downloads for the OneApply browser extension while the official Chr
 
 The extension helps you capture job posts from the browser, send them to OneApply, and generate a tailored resume from the job page you are viewing.
 
+[![Download OneApply Assistant](https://img.shields.io/badge/Download-OneApply%20Assistant-2ea44f?style=for-the-badge&logo=github)](https://github.com/junaydirfan/oneapply-assistant/releases)
+
 ## Get the Extension
 
 Open the latest item on this repository's Releases page and download the file for your browser.
