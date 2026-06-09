@@ -1,0 +1,7 @@
+# Release assets should be attached to GitHub Releases, not committed.
+*.zip
+*.xpi
+*.crx
+
+# Never publish the source-review bundle in the public releases repo.
+/oneapply-assistant-source-*/
